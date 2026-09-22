@@ -1,0 +1,9 @@
+# Generated single-file export
+dist/LOYIL_standalone.html
+
+# Local tooling
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
+
